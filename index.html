@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="نزلها - حمّل فيديوهاتك بسهولة">
+  <title>نزلها | حمّل فيديوهاتك بسهولة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="menuBtn" aria-label="القائمة"><span class="hamburger"></span></button>
+    <button class="icon-btn" id="settingsBtn" aria-label="الإعدادات"><svg viewBox="0 0 24 24"><path d="M12 8.2a3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 0-7.6Zm9 4.9v-2l-2.1-.7a7.2 7.2 0 0 0-.6-1.5l1-2-1.5-1.5-2 1a7.2 7.2 0 0 0-1.5-.6L13.6 2h-2l-.7 2.1a7.2 7.2 0 0 0-1.5.6l-2-1L5.9 5.2l1 2a7.2 7.2 0 0 0-.6 1.5l-2.1.7v2l2.1.7a7.2 7.2 0 0 0 .6 1.5l-1 2 1.5 1.5 2-1a7.2 7.2 0 0 0 1.5.6l.7 2.1h2l.7-2.1a7.2 7.2 0 0 0 1.5-.6l2 1 1.5-1.5-1-2a7.2 7.2 0 0 0 .6-1.5L21 13.1Z"/></svg></button>
+  </header>
+
+  <main class="page">
+    <section class="brand" aria-label="نزلها">
+      <div class="brand-row">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 180 150"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1464ef"/><stop offset=".55" stop-color="#7025d7"/><stop offset="1" stop-color="#ed2476"/></linearGradient></defs><path class="frame" d="M45 35Q45 17 64 17h79q18 0 18 18v75q0 18-18 18H64"/><path class="arrow" d="M89 45v35m-17-15 17 18 17-18"/><path class="swoosh" d="M23 92Q3 126 52 124h87q22 0 30-22"/></svg>
+        </div>
+        <div class="brand-name-wrap"><div class="crown">♛</div><div class="brand-name">نزلها</div></div>
+      </div>
+      <h1>حمّل فيديوهاتك بسهولة</h1>
+      <div class="underline"></div>
+    </section>
+
+    <section class="download-panel">
+      <div class="url-wrap">
+        <span class="link-icon" aria-hidden="true">↗</span>
+        <input id="videoUrl" type="url" inputmode="url" placeholder="الصق رابط الفيديو هنا..." autocomplete="url" aria-label="رابط الفيديو">
+        <button id="pasteBtn" class="paste-btn" aria-label="لصق الرابط" title="لصق الرابط"><svg viewBox="0 0 24 24"><rect x="7" y="4" width="13" height="16" rx="2"/><path d="M5 7H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-1"/></svg></button>
+      </div>
+    </section>
+
+    <section class="platforms" aria-label="اختر المنصة">
+      <button class="platform" data-platform="facebook"><span class="platform-logo facebook">f</span><span>Facebook</span></button>
+      <button class="platform" data-platform="instagram"><span class="platform-logo instagram"><span></span></span><span>Instagram</span></button>
+      <button class="platform" data-platform="tiktok"><span class="platform-logo tiktok">♪</span><span>TikTok</span></button>
+    </section>
+
+    <button class="download-btn" id="downloadBtn"><span class="download-icon">↓</span><span>تحقق من الرابط</span></button>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+
+    <section class="benefits">
+      <div class="benefit"><span class="shield">✓</span><strong>آمن<br>ومضمون</strong></div>
+      <div class="benefit"><span class="bolt">ϟ</span><strong>سريع<br>وفوري</strong></div>
+      <div class="benefit"><span class="star">★</span><strong>دعم<br>لثلاث منصات</strong></div>
+    </section>
+
+    <footer class="footer"><span></span><b>نزلها.. واستمتع بمشاهدة ممتعة</b><i>♥</i><span></span></footer>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="infoDialog"><div class="dialog-content"><button class="close" id="closeDialog" aria-label="إغلاق">×</button><h2 id="dialogTitle">نزلها</h2><p id="dialogText">حمّل فيديوهاتك بسهولة.</p></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
